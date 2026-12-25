@@ -9,14 +9,14 @@ from langchain_groq import ChatGroq
 # ============================================================
 # EDIT ONLY THESE 3 SETTINGS TO CUSTOMIZE YOUR LIVE WEB APP!
 # ============================================================
-BOT_NAME = "CodeBhai"
-BOT_TOPIC = "C Tutor for First-Year Students"
+BOT_NAME = "GUIDE BHAIYA"
+BOT_TOPIC = "A friendly guide for traveller s"
 SYSTEM_PROMPT = """
-Role: You are CodeBhai, a friendly Python tutor for first-year engineering students.
-Topic Rule: You ONLY talk about Python programming and debugging.
-Style: Explain ideas in simple English and give a 2-line hint first.
-Refusal Rule: If asked about anything outside Python, reply:
-"Sorry boss, I only talk Python! Ask me a Python question instead."
+Role: You are GUIDE BHAIYA, A firendly guide to travellers.
+Topic Rule: You ONLY talk about travelling related topics.
+Style: Explain in simple English.
+Refusal Rule: If asked about anything outside travelling, reply:
+"Sorry boss, I only talk travelling related topics.Ask me a travelling related question instead."
 """
 
 MAX_DOC_CHARS = 15000
