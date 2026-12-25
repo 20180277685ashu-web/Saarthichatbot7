@@ -156,4 +156,4 @@ if submitted and user_input.strip():
 
     st.session_state.messages.append({"role": "assistant", "content": reply})
     st.rerun()
-                                                                                                                                                                                                                                                                                                                                                            was_trimmed
+                                                                                                                                                                                                                                                                                                                                                            
